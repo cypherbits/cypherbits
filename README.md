@@ -31,11 +31,11 @@ Repositories I've contributed to outside my own account, updated automatically.
 | [DanWin/le-chat-php](https://github.com/DanWin/le-chat-php) | 11 | 0 | A PHP Chat based on LE CHAT | PHP |
 | [phare/sloggo](https://github.com/phare/sloggo) | 7 | 0 | Minimal RFC 5424 syslog collector and viewer based on DuckDB. Runs as a single, resourc… | TypeScript |
 | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 6 | 5 | Free universal database tool and SQL client | Java |
-| [RayLabsHQ/gitea-mirror](https://github.com/RayLabsHQ/gitea-mirror) | 5 | 0 | Gitea Mirror auto-syncs GitHub repos to your self-hosted Gitea/Forgejo, with a sleek We… | TypeScript |
+| [RayLabsHQ/gitea-mirror](https://github.com/RayLabsHQ/gitea-mirror) | 5 | 0 | Mirror repositories from GitHub, GitLab, Gitea, Forgejo and Codeberg into your self-hos… | TypeScript |
 | [monero-integrations/monerophp](https://github.com/monero-integrations/monerophp) | 2 | 0 | Monero PHP library + JsonRPC Client | PHP |
 | [hacs/default](https://github.com/hacs/default) | 1 | 0 | The home of the default HACS repositories. | Python |
 
-<sub>37 merged PRs across 16 external repositories · last update 2026-12-10</sub>
+<sub>37 merged PRs across 16 external repositories · last update 2026-12-11</sub>
 <!-- CONTRIBUTIONS:END -->
 
 ## 📊 Stats
