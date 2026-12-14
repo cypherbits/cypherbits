@@ -33,9 +33,9 @@ Repositories I've contributed to outside my own account, updated automatically.
 | [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 6 | 5 | Free universal database tool and SQL client | Java |
 | [RayLabsHQ/gitea-mirror](https://github.com/RayLabsHQ/gitea-mirror) | 5 | 0 | Mirror repositories from GitHub, GitLab, Gitea, Forgejo and Codeberg into your self-hos… | TypeScript |
 | [monero-integrations/monerophp](https://github.com/monero-integrations/monerophp) | 2 | 0 | Monero PHP library + JsonRPC Client | PHP |
-| [hacs/default](https://github.com/hacs/default) | 1 | 0 | The home of the default HACS repositories. | Python |
+| [home-assistant/core](https://github.com/home-assistant/core) | 1 | 1 | :house_with_garden: Open source home automation that puts local control and privacy first. | Python |
 
-<sub>37 merged PRs across 16 external repositories · last update 2026-12-13</sub>
+<sub>38 merged PRs across 16 external repositories · last update 2026-12-14</sub>
 <!-- CONTRIBUTIONS:END -->
 
 ## 📊 Stats
