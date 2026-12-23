@@ -31,11 +31,11 @@ Repositories I've contributed to outside my own account, updated automatically.
 | [going-darker/thumbnail-purge-daemon](https://github.com/going-darker/thumbnail-purge-daemon) | 23 | 0 | A Rust daemon to purge Gnome thumbnails when the original file is deleted | Rust |
 | [DanWin/le-chat-php](https://github.com/DanWin/le-chat-php) | 11 | 0 | A PHP Chat based on LE CHAT | PHP |
 | [phare/sloggo](https://github.com/phare/sloggo) | 7 | 0 | Minimal RFC 5424 syslog collector and viewer based on DuckDB. Runs as a single, resourc… | TypeScript |
-| [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 6 | 4 | Free universal database tool and SQL client | Java |
+| [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 6 | 3 | Free universal database tool and SQL client | Java |
 | [RayLabsHQ/gitea-mirror](https://github.com/RayLabsHQ/gitea-mirror) | 5 | 0 | Mirror repositories from GitHub, GitLab, Gitea, Forgejo and Codeberg into your self-hos… | TypeScript |
 | [monero-integrations/monerophp](https://github.com/monero-integrations/monerophp) | 2 | 0 | Monero PHP library + JsonRPC Client | PHP |
 
-<sub>62 merged PRs across 17 external repositories · last update 2026-12-22</sub>
+<sub>62 merged PRs across 17 external repositories · last update 2026-12-23</sub>
 <!-- CONTRIBUTIONS:END -->
 
 ## 📊 Stats
